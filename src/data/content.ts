@@ -260,13 +260,13 @@ export const projects: Project[] = [
   },
   {
     slug: "sixcordes",
-    title: "Six Cordes",
+    title: "Jiphi Music",
     category: "Maison d’instruments · expérience web musicale",
     description:
-      "Site de présentation d’une maison d’instruments à Abidjan : direction chaleureuse, cordes interactives et démonstrations sonores synthétisées avec Web Audio. Catalogue illustratif de 33 références, 45 pages, filtres par famille, niveau, marque et budget, galerie, atelier et sélection pour devis WhatsApp. Musique fournie en boucle, contrôle commun avec les instruments et respect de l’arrêt volontaire. Captures web et mobile, expérience responsive et déploiement GitHub Pages en HTTPS. Catalogue, prix et coordonnées de démonstration à confirmer.",
+      "Site et boutique d’une maison d’instruments à Abidjan : direction chaleureuse, cordes interactives et démonstrations sonores synthétisées avec Web Audio. Catalogue administrable (catégories, produits, photos, prix et promotions), commandes avec paiement à la livraison et suivi par référence, galerie, atelier et sélection pour devis WhatsApp. Musique fournie en boucle, contrôle commun avec les instruments et respect de l’arrêt volontaire. API Node/MongoDB déployée séparément, captures web et mobile, expérience responsive et déploiement GitHub Pages en HTTPS.",
     tags: ["Next.js", "React", "GSAP", "Web Audio", "Framer Motion"],
-    link: "https://sixcordes.myoctogone.com/",
-    linkLabel: "Explorer Six Cordes",
+    link: "https://jiphi.markets/",
+    linkLabel: "Explorer Jiphi Music",
     image: "/images/sixcordes-web.webp",
     mobileImage: "/images/sixcordes-mobile.webp",
     stats: [
